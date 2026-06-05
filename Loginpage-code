@@ -1,0 +1,33 @@
+import java.util.Scanner;
+
+public class LoginSystem {
+    public static void main(String[] args) {
+        // Predefined correct credentials
+        String correctUsername = "admin";
+        String correctPassword = "password123";
+
+        // Create a Scanner object to read console input
+        Scanner scanner = new Scanner(String.in);
+
+        System.out.println("=== JAVA CONSOLE LOGIN SYSTEM ===");
+        
+        // Prompt for username
+        System.out.print("Enter Username: ");
+        String enteredUsername = scanner.nextLine();
+
+        // Prompt for password
+        System.out.print("Enter Password: ");
+        String enteredPassword = scanner.nextLine();
+
+        // Validate the credentials
+        // .equals() is used instead of "==" because we are comparing string content
+        if (enteredUsername.equals(correctUsername) && enteredPassword.equals(correctPassword)) {
+            System.out.println("\n[SUCCESS] Access Granted! Welcome back, " + correctUsername + ".");
+        } else {
+            System.out.println("\n[ERROR] Invalid credentials. Access Denied.");
+        }
+
+        // Close the scanner resource to avoid memory leaks
+        scanner.close();
+    }
+}
