@@ -1,18 +1,40 @@
-[200~<!--
-Source - https://stackoverflow.com/q/74496402
-Posted by Psychzor, modified by community. See post 'Timeline' for change history
-Retrieved 2026-06-08, License - CC BY-SA 4.0
--->
+// Source - https://stackoverflow.com/a/40858252
+// Posted by Armando Lee, modified by community. See post 'Timeline' for change history
+// Retrieved 2026-06-08, License - CC BY-SA 3.0
 
-<div>
-    <label for="username">Username:</label>
-    <input type="text" id="username" name="username">
-</div>
-<p></p>
-<div>
-    <label for="pass">Password:</label>
-    <input type="password" id="pass" name="password" minlength="8" required="">
-</div>
+import java.util.Scanner;
 
-<input type="submit" value="Sign in">
+public class LoginMain {
 
+public static void main(String[] args) {
+
+    String Username;
+    String Password;
+
+    Password = "123";
+    Username = "wisdom";
+
+    Scanner input1 = new Scanner(System.in);
+    System.out.println("Enter Username : ");
+    String username = input1.next();
+
+    Scanner input2 = new Scanner(System.in);
+    System.out.println("Enter Password : ");
+    String password = input2.next();
+
+    if (username.equals(Username) && password.equals(Password)) {
+
+        System.out.println("Access Granted! Welcome!");
+    }
+
+    else if (username.equals(Username)) {
+        System.out.println("Invalid Password!");
+    } else if (password.equals(Password)) {
+        System.out.println("Invalid Username!");
+    } else {
+        System.out.println("Invalid Username & Password!");
+    }
+
+}
+
+}
